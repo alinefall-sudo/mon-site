@@ -1,0 +1,43 @@
+header{
+    background-color: white;
+    font-size: 30px;
+}
+a{
+    text-decoration: none;
+    margin: 10rem;
+}
+a:hover{
+    background-color: #aba9a9;
+    color: white;
+}
+table,tr,th,td{
+    border: 1px solid black;
+    padding: 8px;
+    border-collapse: collapse;
+}
+th{
+    background-color: aqua;
+    color: rgb(18, 18, 117);
+}
+td{
+    background-color: #aba9a9;
+    color: white;
+}
+caption{
+    margin-bottom: 10px;
+    font-size: 1.4em;
+    font-weight: bold;
+}
+footer{
+    background: white;
+    color: rgb(108, 72, 72);
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 40px;
+}
+footer p{
+    margin: 5px 0;
+}
+body{
+    background: rgb(207, 82, 207);
+}
